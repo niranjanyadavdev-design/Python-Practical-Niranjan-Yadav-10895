@@ -1,7 +1,5 @@
-# Python-Practical-Niranjan-Yadav-10895
-Python Practical Assignment - All 5 Units
 # 🐍 Python Practical Assignment
-
+Python Practical Assignment - All 5 Units
 ### Rungta International Skills University
 
 Welcome to my Python Practical Assignment repository. This repository contains Python programs covering all five units of the Python Programming syllabus.
